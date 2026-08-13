@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DRIP — Streetwear para quem vive a cultura</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="navbar__inner">
+      <a href="#" class="logo">
+        <img src="assets/logo.png" alt="DRIP Streetwear Clothing" class="logo__img">
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="#" class="active">Home</a>
+        <a href="#produtos">Produtos</a>
+        <a href="#sobre">Quem Somos</a>
+        <a href="#contato">Contato</a>
+        <a href="#cadastro">Cadastro</a>
+      </nav>
+
+      <div class="navbar__icons">
+        <button type="button" aria-label="Buscar" class="icon-btn">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+        </button>
+        <button type="button" aria-label="Conta" class="icon-btn">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>
+        </button>
+        <button type="button" aria-label="Carrinho" class="icon-btn">
+          <svg viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>
+        </button>
+      </div>
+
+      <button type="button" class="hamburger" aria-label="Abrir Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero__left">
+        <p class="eyebrow">Nova Coleção 2026</p>
+        <h1 class="hero__title">Streetwear<br>para quem<br>vive a cultura.</h1>
+        <span class="hero__rule"></span>
+        <p class="hero__desc">Peças exclusivas inspiradas no skate, música, arte urbana e atitude real.</p>
+        
+        <a href="#produtos" class="btn btn--yellow">
+          Ver coleção 
+          <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+        
+        <img src="assets/graffiti-tag.png" alt="" class="tag-scribble" aria-hidden="true">
+      </div>
+
+      <div class="hero__right">
+        <div class="hero__photo">
+          <img src="assets/hero-model.png" alt="Modelo DRIP vestindo boné verde, camiseta bege e calça com listra amarela">
+        </div>
+        <div class="hero__texture">
+          <img src="assets/hero-texture.png" alt="Textura DRIP em foto P&W">
+        </div>
+      </div>
+    </section>
+
+    <section class="sobre" id="sobre">
+      <span class="sobre__vertical" aria-hidden="true">SOBRE</span>
+
+      <div class="sobre__content">
+        <h2 class="sobre__title">Mais que roupas,<br>um estilo de vida.</h2>
+        <p class="sobre__desc">A DRIP nasceu da rua e para a rua. Valorizamos a autenticidade, a criatividade e a liberdade de expressão em cada peça que criamos.</p>
+        <a href="#" class="btn btn--outline">
+          Conheça a nossa história 
+          <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+
+      <div class="sobre__gallery">
+        <img class="lightning lightning--top" src="assets/lightning.png" alt="" aria-hidden="true">
+        <img class="lightning lightning--bottom" src="assets/lightning.png" alt="" aria-hidden="true">
+        
+        <figure class="sobre__photo sobre__photo--1"><img src="assets/skate.png" alt="Skatista andando de skate à noite na cidade"></figure>
+        <figure class="sobre__photo sobre__photo--2"><img src="assets/hoodie-back.png" alt="Modelo de costas usando moletom com estampa DRIP"></figure>
+        <figure class="sobre__photo sobre__photo--3"><img src="assets/northface.png" alt="Detalhe de jaqueta streetwear colorida"></figure>
+      </div>
+    </section>
+
+    <section class="why">
+      <h2 class="section-title center">Por que escolher a DRIP?</h2>
+
+      <div class="why__grid">
+        <article class="why__item">
+          <span class="why__icon">
+            <svg viewBox="0 0 24 24"><path d="M8 4h8l2 3-3 2v11H9V9L6 7z"/></svg>
+          </span>
+          <h3>Estilo urbano</h3>
+          <p>Peças inspiradas no skate, no hip hop e na cultura streetwear</p>
+        </article>
+
+        <article class="why__item">
+          <span class="why__icon">
+            <svg viewBox="0 0 24 24"><path d="M8 4l4 2 4-2 3 3-2 2v10H7V9L5 7z"/></svg>
+          </span>
+          <h3>Design exclusivo</h3>
+          <p>Modelagens únicas com atitude e identidade própria</p>
+        </article>
+
+        <article class="why__item">
+          <span class="why__icon">
+            <svg viewBox="0 0 24 24"><path d="M2 15V7h11v8M13 10h4l4 4v1h-8"/><circle cx="7" cy="18" r="1.6"/><circle cx="17" cy="18" r="1.6"/></svg>
+          </span>
+          <h3>Entrega rápida</h3>
+          <p>Enviamos para todo o Brasil com segurança e agilidade.</p>
+        </article>
+
+        <article class="why__item">
+          <span class="why__icon">
+            <svg viewBox="0 0 24 24"><path d="M12 3l2.4 5 5.6.5-4.2 3.7 1.3 5.5L12 14.9 6.9 17.7l1.3-5.5L4 8.5 9.6 8z"/></svg>
+          </span>
+          <h3>Qualidade premium</h3>
+          <p>Materiais selecionados e acabamento de alta qualidade.</p>
+        </article>
+      </div>
+
+      <div class="banner-strip">
+        <img src="assets/banner-strip.png" alt="Detalhe artístico com frase 'the story' e 'gang!' em grafite">
+      </div>
+    </section>
+
+    <section class="products" id="produtos">
+      <div class="products__head">
+        <div>
+          <h2 class="section-title">Nova Coleção</h2>
+          <span class="section-title__rule"></span>
+        </div>
+        <a href="#" class="btn btn--outline-sm">
+          Ver todos os produtos 
+          <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+
+      <div class="products__grid">
+        <article class="product-card">
+          <div class="product-card__img"><img src="assets/product-nike.png" alt="Tênis Nike dentro de bolsa de couro"></div>
+          <div class="product-card__info"><span>Sneakers, Nike</span><span class="price">100$</span></div>
+        </article>
+        <article class="product-card">
+          <div class="product-card__img"><img src="assets/product-stussy.png" alt="Jaqueta verde limão Stüssy"></div>
+          <div class="product-card__info"><span>Jacket, Stüssy and Salomon</span><span class="price">70$</span></div>
+        </article>
+        <article class="product-card">
+          <div class="product-card__img"><img src="assets/product-nb.png" alt="Tênis New Balance suspenso no ar"></div>
+          <div class="product-card__info"><span>Sneakers, New Balance</span><span class="price">120$</span></div>
+        </article>
+        <article class="product-card">
+          <div class="product-card__img"><img src="assets/northface.png" alt="Detalhe de jaqueta The North Face colorida"></div>
+          <div class="product-card__info"><span>Polo The North Face</span><span class="price">89$</span></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="reviews">
+      <h2 class="section-title center">O que nossos clientes dizem</h2>
+      <span class="section-title__rule center"></span>
+
+      <div class="reviews__grid">
+        <blockquote class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>“Qualidade absurda! As peças têm um caimento perfeito.”</p>
+          <cite class="handle">@caio.skt</cite>
+        </blockquote>
+        <blockquote class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>“Entrega rápida e o atendimento é muito bom. Voltarei a comprar!”</p>
+          <cite class="handle">@gabriel_26k</cite>
+        </blockquote>
+        <blockquote class="review-card">
+          <div class="stars">★★★★★</div>
+          <p>“A melhor loja streetwear que já comprei. Recomendo demais!”</p>
+          <cite class="handle">@vitor_henq</cite>
+        </blockquote>
+      </div>
+
+      <div class="reviews__dots">
+        <span class="dot dot--active"></span>
+        <span class="dot"></span>
+        <span class="dot"></span>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="cta__content">
+        <h2>Entre para o <span class="highlight">movimento DRIP</span></h2>
+        <p>Vista sua atitude. Represente a rua</p>
+        <a href="#produtos" class="btn btn--yellow">
+          Explorar a coleção 
+          <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer" id="contato">
+    <div class="footer__grid">
+      <div>
+        <h4>Endereço</h4>
+        <p>Urban Streetwear.<br>Lorem Ipsum</p>
+      </div>
+      <div>
+        <h4>E-mail</h4>
+        <p><a href="mailto:hola@urbanstreetwear.com">hola@urbanstreetwear.com</a></p>
+      </div>
+      <div>
+        <h4>Explore mais</h4>
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+          <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M15 3h-2a5 5 0 0 0-5 5v2H6v4h2v7h4v-7h3l1-4h-4V8a1 1 0 0 1 1-1h3z"/></svg></a>
+          <a href="#" aria-label="Twitter"><svg viewBox="0 0 24 24"><path d="M23 3a10.9 10.9 0 0 1-3.14 1.53 4.48 4.48 0 0 0-7.86 3v1A10.66 10.66 0 0 1 3 4s-4 9 5 13a11.64 11.64 0 0 1-7 2c9 5 20 0 20-11.5a4.5 4.5 0 0 0-.08-.83A7.72 7.72 0 0 0 23 3z"/></svg></a>
+        </div>
+      </div>
+    </div>
+    <p class="footer__legal">© 2026 DRIP. Todos os direitos reservados.</p>
+  </footer>
+
+</body>
+</html>
